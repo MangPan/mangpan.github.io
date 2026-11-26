@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MangPan | 웹 포트폴리오</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/devportfolio.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+    <nav aria-label="주 메뉴">
+        <ul id="menu" class="shadow">
+            <li><a href="#about">소개</a></li>
+            <li><a href="#projects">프로젝트</a></li>
+            <li><a href="https://github.com/MangPan">GitHub</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <div id="lead">
+        <div id="lead-content">
+            <h1>MangPan</h1>
+            <h2 class="byline">by 2025810083 강민준</h2>
+            <p class="lead-subtitle">웹프로그래밍 포트폴리오</p>
+            <a href="#projects" class="btn-rounded-white">프로젝트 보기</a>
+        </div>
+        <div id="lead-overlay" aria-hidden="true"></div>
+    </div>
+    <section id="about" aria-labelledby="about-title">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4">
+                    <h2 id="about-title" class="heading">소개</h2>
+                </div>
+                <div class="col-md-8">
+                    <p>웹프로그래밍 수업에서 만든 대기오염 정보 조회, 서울시 문화행사 알리미, 공공도서관 검색을 모았습니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="background-alt" aria-labelledby="projects-title">
+        <h2 id="projects-title" class="heading">프로젝트</h2>
+        <div class="container">
+            <article class="project shadow-large">
+                <div class="project-image"><img src="./images/air.png" alt="지도와 대기질 측정 표" width="330" height="200"></div>
+                <div class="project-info">
+                    <h3>Air Pollution Inquiry Mashup</h3>
+                    <p>측정소별 미세먼지 등급과 관측값을 지도에서 확인하고, 대기질 예보를 조회합니다.</p>
+                    <a href="https://mangpan-airkorea-23.netlify.app/" aria-label="대기오염 정보 조회 열기">프로젝트 열기</a>
+                </div>
+            </article>
+            <article class="project shadow-large">
+                <div class="project-image"><img src="./images/events.png" alt="행사 포스터와 검색 결과" width="330" height="200"></div>
+                <div class="project-info">
+                    <h3>서울시 문화행사 알리미</h3>
+                    <p>문화행사를 분야별로 검색합니다. PWA는 마지막에 받은 행사 목록을 오프라인에서도 조회합니다.</p>
+                    <a href="https://mangpan-events-24.netlify.app/" aria-label="서울시 문화행사 알리미 PWA 열기">프로젝트 열기</a>
+                </div>
+            </article>
+            <article class="project shadow-large">
+                <div class="project-image"><img src="./images/library.png" alt="카카오 지도와 공공도서관 목록" width="330" height="200"></div>
+                <div class="project-info">
+                    <h3>서울시 공공도서관 검색</h3>
+                    <p>자치구별 도서관의 이용시간과 휴관일을 조회하고 카카오 지도에서 위치를 확인합니다.</p>
+                    <a href="https://mangpan-library-22.netlify.app/" aria-label="서울시 공공도서관 검색 열기">프로젝트 열기</a>
+                </div>
+            </article>
+        </div>
+    </section>
+</main>
+</body>
+</html>
